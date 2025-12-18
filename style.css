@@ -1,0 +1,306 @@
+#products {
+  margin-top: 30px;
+}
+
+.product {
+  width: 200px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.product/* img {
+  width: 100%;
+} */
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product button {
+  background: black;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.product {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product h3 {
+  margin: 10px 0 5px;
+}
+
+.product p {
+  font-weight: bold;
+}
+@media (max-width: 768px) {
+  #products {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: pink;
+}
+
+.navbar a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: pink;
+  color: black;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color:black;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+/* 🔹 CART PAGE STYLING */
+#cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+#cart-items .product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+#cart-items .product img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+#cart-items .product h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+#cart-items .product p {
+  margin: 0;
+  font-weight: bold;
+}
+/* ===== CART PAGE IMAGE FIX ===== */
+
+#cart-items .product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+}
+
+#cart-items .product-img {
+  width: 70px !important;
+  height: 70px !important;
+  object-fit: cover;
+  border-radius: 6px;
+}
+/* ===== CART PAGE FIX ===== */
+
+#cart-items {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.cart-item {
+  display: flex;
+  gap: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 6px;
+}
+
+.cart-details h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.cart-details p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.cart-details button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+/* PRODUCT PAGE IMAGES ONLY */
+#products img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* CART PAGE IMAGES ONLY */
+#cart-items img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+#cart-items {
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-item img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cart-details h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.cart-details p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.qty button {
+  width: 28px;
+  height: 28px;
+  font-size: 18px;
+  cursor: pointer;
+}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Order Placed</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 style="text-align:center;">🎉 Order Placed Successfully!</h2>
+<p style="text-align:center;">Thank you for shopping with Trendy Collection</p>
+
+<div style="text-align:center;">
+  <a href="products.html">Continue Shopping</a>
+</div>
+
+</body>
+</html>
+.search-bar {
+  width: 90%;
+  max-width: 500px;
+  padding: 10px;
+  margin: 15px auto;
+  display: block;
+  font-size: 16px;
+}
+.filter {
+  padding: 8px;
+  margin: 10px auto;
+  display: block;
+  font-size: 15px;
+}
+.auth-box {
+  max-width: 350px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.auth-box button {
+  padding: 10px;
+  width: 100%;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.search-bar {
+  padding: 10px;
+  width: 250px;
+}
+
+.filter {
+  padding: 10px;
+}

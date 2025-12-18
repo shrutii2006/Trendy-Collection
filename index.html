@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trendy Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Trendy Collection</h1>
+  <p>Unique • Useful • Beautiful</p>
+  <button id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+</header>
+
+<section id="products-section">
+  <h2>Our Products</h2>
+  <div id="products"></div>
+</section>
+
+<section id="checkout-section" style="display:none;">
+  <h2>Delivery Details</h2>
+  <form id="checkout-form">
+    <input type="text" placeholder="Full Name" required>
+    <input type="text" placeholder="Address" required>
+    <input type="text" placeholder="Phone Number" required>
+    <button type="submit" id="pay-btn">Proceed to Payment</button>
+  </form>
+</section>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+<nav class="navbar">
+  <h2>Trendy Collection</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="login.html">Login</a>
+  </div>
+</nav>

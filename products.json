@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Bangles Box",
+    "image": "images/bangles_box.jpg",
+    "price": "399",
+    "description": "Beautiful bangles storage box"
+  },
+  {
+    "name": "Kettle",
+    "image": "images/kettle.jpg",
+    "price": "489",
+    "description": "Stylish kettle"
+  },
+  {
+    "name": "Paint Cleaner",
+    "image": "images/paint_cleaner.jpg",
+    "price": "339",
+    "description": "Perfect for cleaning paint"
+  }
+]
